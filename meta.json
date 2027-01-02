@@ -1,0 +1,8 @@
+{
+  "updated_at": "2027-01-02T14:25:50.563437+00:00",
+  "model": "finbert",
+  "model_repo": "ProsusAI/finbert",
+  "headlines_used": 1457,
+  "last_headline_at": "2027-01-02T14:15:00+00:00",
+  "rebuilt_from": "2026-12-29T14:00:00+00:00"
+}
